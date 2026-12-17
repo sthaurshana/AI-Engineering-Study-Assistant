@@ -1,0 +1,61 @@
+user_input,retrieved_contexts,response,reference,faithfulness,context_precision,context_recall
+What is fixed cost?,"['cision\n5. Marginal Cost:\nIt represents the incremental cost incurred when producing additional \nunits of a good or services\ni.e. Marginal Cost=\n𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝐶𝑜𝑠𝑡\n𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝑄𝑢𝑎𝑛𝑡𝑖𝑡𝑦\nCost for Business Decision\n6. Fixed Cost:\nThey are the expenses that remain the same no matter how much a \ncompany produces such as rent, property tax, insurance, etc.\nThey are normally independent of a company’s specific business \nactivities.\nCost for Business Decision\n7. Variable Cost:\nThey are the expenses that change', '. Variable Cost:\nThey are the expenses that change\nbased on how much a company\nproduces and sells such as labour, raw\nmaterials, transportation expenditure,\netc.\nThey are the cost which are output\ndependent.\nTotal cost is the summation of fixed\ncost and variable cost.\n\nNumerical\nQ. Following are the data for manufacturing of 100 tennis racquets:\nTimber 1 m3 @Rs. 20,000/m3\nGut 50 m@ Rs. 150/m\nPaints 25 kg @Rs. 300/kg\nDirect expenses= Rs. 5000\nLabour hours needed 200 hrs @Rs. 25/hr\nAnnual factory ', 'nd design, hire of special tools and\nequipment, etc.\nII. Indirect or Overhead Cost\n\uf0d8 Indirect cost are the costs related to the particular object that cannot \nbe traced to a specific unit of production. It is the aggregate of the \nfollowing three elements:\na. Indirect Material Cost: The cost of\nmaterial not directly traceable and\nthose extremely small in monetary\nvalue are called indirect material cost.\nExample, lubricant for machinery,\npackaging materials for raw material,\netc.\nb. Indirect Labo']","Hello! I'd be happy to help you with your studies. Based on the study notes provided, here is the answer:
+
+### **Fixed Cost**
+
+* **Definition:** Fixed costs are expenses that remain the same no matter how much a company produces.
+* **Key Characteristics:**
+  * They are normally independent of a company’s specific business activities.
+* **Examples:** 
+  * Rent
+  * Property tax
+  * Insurance","Fixed costs are expenses that remain the same no matter how much a company produces. Examples include rent, property tax and insurance.",1.0,0.9999999999,1.0
+What is variable cost?,"['. Variable Cost:\nThey are the expenses that change\nbased on how much a company\nproduces and sells such as labour, raw\nmaterials, transportation expenditure,\netc.\nThey are the cost which are output\ndependent.\nTotal cost is the summation of fixed\ncost and variable cost.\n\nNumerical\nQ. Following are the data for manufacturing of 100 tennis racquets:\nTimber 1 m3 @Rs. 20,000/m3\nGut 50 m@ Rs. 150/m\nPaints 25 kg @Rs. 300/kg\nDirect expenses= Rs. 5000\nLabour hours needed 200 hrs @Rs. 25/hr\nAnnual factory ', 'cision\n5. Marginal Cost:\nIt represents the incremental cost incurred when producing additional \nunits of a good or services\ni.e. Marginal Cost=\n𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝐶𝑜𝑠𝑡\n𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝑄𝑢𝑎𝑛𝑡𝑖𝑡𝑦\nCost for Business Decision\n6. Fixed Cost:\nThey are the expenses that remain the same no matter how much a \ncompany produces such as rent, property tax, insurance, etc.\nThey are normally independent of a company’s specific business \nactivities.\nCost for Business Decision\n7. Variable Cost:\nThey are the expenses that change', 'aced to a unit of product.\nExample cost of paper in\nbook, wood in furniture, etc.\nb. Direct Labor Cost: The cost of\nproduction that can be directly and\nconveniently traced to a unit of\nproduction are called direct labor\ncost.\nE.g.: Welders in metal fabrication,\ncarpenters in woodwork, etc.\nc. Direct Expenses: The production expenses that\ncan be directly and conveniently traced to a unit\nof production are called direct expenses. Example\ndrawings and design, hire of special tools and\nequipment, et']","Hello! I'd be happy to help you with that. 
+
+Based on your study notes, here is what a **Variable Cost** is:
+
+* **Definition:** They are expenses that change based on how much a company produces and sells.
+* **Output Dependent:** They are costs that depend directly on the output.
+* **Examples:** 
+  * Labour
+  * Raw materials (like paper in a book or wood in furniture)
+  * Transportation expenditure
+
+Let me know if you need help with anything else from your notes!","Variable costs change based on how much a company produces and sells. Examples include labour, raw materials and transportation expenditure.",1.0,0.99999999995,1.0
+What is prime cost and what are its elements?,"['y a manufacturer while \nconverting raw materials into completed products.\nI. Direct Cost(Prime Cost):\n\uf0d8 They are the cost that can be traced directly to a specific \nconstruction activity, task or a project.\n\uf0d8 It is the aggregate of following three elements:\na. Direct material cost\nb. Direct Labour cost\nc. Direct expenses\na. Direct Material Cost: It is\nthe cost associated with\nthose materials and\ncomponents that can be\ndirectly and conveniently\ntraced to a unit of product.\nExample cost of paper i', 'aced to a unit of product.\nExample cost of paper in\nbook, wood in furniture, etc.\nb. Direct Labor Cost: The cost of\nproduction that can be directly and\nconveniently traced to a unit of\nproduction are called direct labor\ncost.\nE.g.: Welders in metal fabrication,\ncarpenters in woodwork, etc.\nc. Direct Expenses: The production expenses that\ncan be directly and conveniently traced to a unit\nof production are called direct expenses. Example\ndrawings and design, hire of special tools and\nequipment, et', 'ur hours needed 200 hrs @Rs. 25/hr\nAnnual factory overhead =Rs.  20,00,000\nAnnual labour hours= Rs. 2,00,000 hours\nBreakdown the costs into the components of prime cost and overhead cost . \nFind out the manufacturing cost of each racquet. \n']","Hello! I'm here to help you with your studies. Based on the study notes provided, here is the answer to your question:
+
+### **Prime Cost**
+* **Direct Cost (Prime Cost):** These are costs that can be traced directly to a specific construction activity, task, or project.
+
+### **Elements of Prime Cost**
+Prime cost is the aggregate of the following three elements:
+* **a. Direct Material Cost:** The cost associated with materials and components that can be directly and conveniently traced to a unit of product. 
+  * *Example:* Cost of paper in a book, wood in furniture, etc.
+* **b. Direct Labor Cost:** The cost of production that can be directly and conveniently traced to a unit of production. 
+  * *Example:* Welders in metal fabrication, carpenters in woodwork, etc.
+* **c. Direct Expenses:** The production expenses that can be directly and conveniently traced to a unit of production. 
+  * *Example:* Drawings and design, hire of special tools and equipment, etc.
+
+Let me know if you need help with anything else from your notes!","Prime cost is the aggregate of direct material cost, direct labour cost and direct expenses.",1.0,0.9999999999,1.0
+What is indirect cost?,"['nd design, hire of special tools and\nequipment, etc.\nII. Indirect or Overhead Cost\n\uf0d8 Indirect cost are the costs related to the particular object that cannot \nbe traced to a specific unit of production. It is the aggregate of the \nfollowing three elements:\na. Indirect Material Cost: The cost of\nmaterial not directly traceable and\nthose extremely small in monetary\nvalue are called indirect material cost.\nExample, lubricant for machinery,\npackaging materials for raw material,\netc.\nb. Indirect Labo', ' materials for raw material,\netc.\nb. Indirect Labour Cost: The labor\ncosts that are not directly traceable\nor those extremely small in\nmonetary value are called indirect\nlabor cost. Example cost associated\nwith storekeeper, security guards,\netc.\nc. Indirect Expenses: The expenses that are not directly traceable\nand those extremely small in monetary value are called indirect\nexpenses. Example: factory rent, insurance charges, lighting, etc.\n2. Non Manufacturing Cost\n\uf0d8 This cost includes all the c', 'y a manufacturer while \nconverting raw materials into completed products.\nI. Direct Cost(Prime Cost):\n\uf0d8 They are the cost that can be traced directly to a specific \nconstruction activity, task or a project.\n\uf0d8 It is the aggregate of following three elements:\na. Direct material cost\nb. Direct Labour cost\nc. Direct expenses\na. Direct Material Cost: It is\nthe cost associated with\nthose materials and\ncomponents that can be\ndirectly and conveniently\ntraced to a unit of product.\nExample cost of paper i']","Based on the study notes provided, here is the answer to your question:
+
+### What is an Indirect Cost?
+
+* **Definition:** Indirect costs are costs related to a particular object that cannot be traced to a specific unit of production.
+* **Elements:** It is the aggregate of the following three elements:
+  * **Indirect Material Cost:** The cost of material not directly traceable and those extremely small in monetary value (e.g., lubricant for machinery, packaging materials for raw material, etc.).
+  * **Indirect Labour Cost:** The labor costs that are not directly traceable or those extremely small in monetary value (e.g., cost associated with storekeeper, security guards, etc.).
+  * **Indirect Expenses:** The expenses that are not directly traceable and those extremely small in monetary value (e.g., factory rent, insurance charges, lighting, etc.).","Indirect costs are related to a particular object but cannot be traced to a specific unit of production. They include indirect material, indirect labour and indirect expenses.",1.0,0.99999999995,
+What is non-manufacturing cost?,"[' materials for raw material,\netc.\nb. Indirect Labour Cost: The labor\ncosts that are not directly traceable\nor those extremely small in\nmonetary value are called indirect\nlabor cost. Example cost associated\nwith storekeeper, security guards,\netc.\nc. Indirect Expenses: The expenses that are not directly traceable\nand those extremely small in monetary value are called indirect\nexpenses. Example: factory rent, insurance charges, lighting, etc.\n2. Non Manufacturing Cost\n\uf0d8 This cost includes all the c', ' Manufacturing Cost\n\uf0d8 This cost includes all the costs associated with activities carried out\nin support of any manufacturing operations.\n\uf0d8Example research and development, selling and marketing,\nDistribution, administrative works, etc.\nCost for Business Decision\n1. Differential Cost: It is the difference in costs between any two\nalternatives. It is the difference in total cost that results from\nselecting one alternative instead of another.\n2. Differential Revenue: It is the difference in revenu', 'nd design, hire of special tools and\nequipment, etc.\nII. Indirect or Overhead Cost\n\uf0d8 Indirect cost are the costs related to the particular object that cannot \nbe traced to a specific unit of production. It is the aggregate of the \nfollowing three elements:\na. Indirect Material Cost: The cost of\nmaterial not directly traceable and\nthose extremely small in monetary\nvalue are called indirect material cost.\nExample, lubricant for machinery,\npackaging materials for raw material,\netc.\nb. Indirect Labo']","Hello! I would be happy to help you with your question based on your study notes. 
+
+Here is the answer regarding **Non-Manufacturing Cost**:
+
+### Non-Manufacturing Cost
+* This cost includes all the costs associated with activities carried out in support of any manufacturing operations.
+* **Examples:** 
+  * Research and development
+  * Selling and marketing
+  * Distribution
+  * Administrative works
+
+Let me know if you need help with anything else from your notes!","Non-manufacturing cost includes costs associated with activities carried out in support of manufacturing operations, such as research and development, selling and marketing, distribution and administrative work.",,0.0,1.0

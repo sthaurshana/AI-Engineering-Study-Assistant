@@ -1,0 +1,9 @@
+
+streamlit
+google-genai
+python-dotenv
+pypdf
+chromadb
+ragas==0.4.4
+datasets
+pandas
